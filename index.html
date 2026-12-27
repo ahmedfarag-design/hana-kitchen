@@ -173,12 +173,12 @@ body.cartbar-on .wrap{padding-bottom:152px}
 .only-print{display:none}
 
 .hero-grain{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:7px 7px;opacity:.5}
-.brandmark{width:44px;height:44px;flex:0 0 auto;object-fit:contain;border-radius:50%}
+.brandmark{width:52px;height:52px;flex:0 0 auto;object-fit:contain;border-radius:50%;background:var(--cream);box-shadow:0 0 0 1px rgba(226,192,138,.45)}
 .tagline{font-size:9px;color:var(--gold-l);letter-spacing:.02em}
 .masthead .brand{display:flex;flex-direction:row;align-items:center;gap:10px}
 .masthead .brand .txt{display:flex;flex-direction:column;gap:4px}
 .card .sizes{display:flex;gap:4px;margin-top:auto}
-.card .sz{flex:1;min-width:0;border:1px solid rgba(185,138,70,.45);background:transparent;border-radius:9px;padding:4px 2px;min-height:44px;min-height:44px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;color:var(--ink);font-family:inherit}
+.card .sz{flex:1;min-width:0;border:1px solid rgba(185,138,70,.45);background:transparent;border-radius:9px;padding:4px 2px;min-height:44px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;color:var(--ink);font-family:inherit}
 .card .sz .l{font-size:10.5px;color:var(--ink-3);line-height:1.2}
 .card .sz .p{font-size:11.5px;font-weight:600;line-height:1.2}
 .card .sz.on{border-color:var(--gold);background:rgba(185,138,70,.14)}
@@ -229,8 +229,6 @@ body.cartbar-on .wrap{padding-bottom:152px}
     }
   };
   var SHOP = CFG.shop;
-  var PREVIEW_PRODUCTS = [{"id":"mahshi-mix","name_ar":"محشي مشكل","unit_ar":"كيلو","note_ar":"الكيلو يكفي ٣ لـ٤ أفراد","category":"mahshi","price":140.0,"sort":10,"photo":null,"active":true},{"id":"mahshi-koronb","name_ar":"محشي كرنب","unit_ar":"كيلو","note_ar":"الكيلو يكفي ٣ لـ٤ أفراد","category":"mahshi","price":140.0,"sort":20,"photo":null,"active":true},{"id":"mahshi-basal","name_ar":"محشي بصل","unit_ar":"كيلو","note_ar":"الكيلو يكفي ٣ لـ٤ أفراد","category":"mahshi","price":140.0,"sort":30,"photo":null,"active":true},{"id":"mahshi-wara2","name_ar":"محشي ورق عنب","unit_ar":"كيلو","note_ar":"الكيلو يكفي ٣ لـ٤ أفراد","category":"mahshi","price":240.0,"sort":40,"photo":null,"active":true},{"id":"mombar","name_ar":"ممبار","unit_ar":"كيلو","note_ar":"الكيلو يكفي ٣ لـ٤ أفراد","category":"mahshi","price":330.0,"sort":50,"photo":null,"active":true},{"id":"wara2-brish","name_ar":"ورق عنب بالبريش","unit_ar":"كيلو","note_ar":"يكفي ٤-٥ أفراد","category":"mahshi","price":650.0,"sort":60,"photo":null,"active":true},{"id":"wara2-kaware3","name_ar":"ورق عنب بالكوارع","unit_ar":"كيلو","note_ar":"يكفي ٤-٥ أفراد","category":"mahshi","price":600.0,"sort":70,"photo":null,"active":true},{"id":"batates-mafr","name_ar":"بطاطس باللحمة المفرومة","unit_ar":"الطبق","note_ar":"تكفي ٤ أفراد","category":"mahshi","price":350.0,"sort":80,"photo":null,"active":true},{"id":"chicken-rosto","name_ar":"فرخة مشوية رستو","unit_ar":"فرخة","note_ar":null,"category":"birds","price":320.0,"sort":90,"photo":null,"active":true},{"id":"chicken-mahshya","name_ar":"فرخة محشية","unit_ar":"فرخة","note_ar":null,"category":"birds","price":350.0,"sort":100,"photo":null,"active":true},{"id":"hamam-mahshi","name_ar":"جوز حمام محشي","unit_ar":"جوز","note_ar":null,"category":"birds","price":400.0,"sort":110,"photo":null,"active":true},{"id":"hamam-kaddab","name_ar":"حمام كداب","unit_ar":"الطبق","note_ar":null,"category":"birds","price":300.0,"sort":120,"photo":null,"active":true},{"id":"bat-badany","name_ar":"بطة بلدي محشية","unit_ar":"بطة","note_ar":null,"category":"birds","price":null,"sort":130,"photo":null,"active":true},{"id":"deek-roumy","name_ar":"ديك رومي","unit_ar":"كيلو","note_ar":null,"category":"birds","price":null,"sort":140,"photo":null,"active":true},{"id":"kabab-halla","name_ar":"كباب حلة","unit_ar":"كيلو","note_ar":"بالكيلو .. يكفي ٤ أفراد","category":"meat","price":650.0,"sort":150,"photo":null,"active":true},{"id":"kofta","name_ar":"كفتة","unit_ar":"كيلو","note_ar":"بالكيلو .. يكفي ٤ أفراد","category":"meat","price":600.0,"sort":160,"photo":null,"active":true},{"id":"kofta-dani","name_ar":"كفتة ضاني","unit_ar":"كيلو","note_ar":"بالكيلو .. يكفي ٤ أفراد","category":"meat","price":700.0,"sort":170,"photo":null,"active":true},{"id":"riyash-dani","name_ar":"ريش ضاني","unit_ar":"كيلو","note_ar":"بالكيلو .. يكفي ٤ أفراد","category":"meat","price":800.0,"sort":180,"photo":null,"active":true},{"id":"riyash-batalo","name_ar":"ريش بتلو","unit_ar":"كيلو","note_ar":"بالكيلو .. يكفي ٤ أفراد","category":"meat","price":700.0,"sort":190,"photo":null,"active":true},{"id":"kebda-iskandarani","name_ar":"كبدة إسكندراني","unit_ar":"كيلو","note_ar":"بالكيلو .. يكفي ٤ أفراد","category":"meat","price":550.0,"sort":200,"photo":null,"active":true},{"id":"tagen-khodar","name_ar":"خضار باللحمة","unit_ar":"طاجن","note_ar":"بنص كيلو لحمة .. تكفي ٣ لـ٤ أفراد","category":"tagen","price":450.0,"sort":210,"photo":null,"active":true},{"id":"tagen-bamia","name_ar":"بامية باللحمة","unit_ar":"طاجن","note_ar":"بنص كيلو لحمة .. تكفي ٣ لـ٤ أفراد","category":"tagen","price":450.0,"sort":220,"photo":null,"active":true},{"id":"tagen-batates","name_ar":"بطاطس باللحمة","unit_ar":"طاجن","note_ar":"بنص كيلو لحمة .. تكفي ٣ لـ٤ أفراد","category":"tagen","price":450.0,"sort":230,"photo":null,"active":true},{"id":"tagen-qolqas","name_ar":"قلقاس باللحمة","unit_ar":"طاجن","note_ar":"بنص كيلو لحمة .. تكفي ٣ لـ٤ أفراد","category":"tagen","price":450.0,"sort":240,"photo":null,"active":true},{"id":"macarona-s","name_ar":"مكرونة بشاميل · صغير","unit_ar":"صينية","note_ar":null,"category":"pans","price":200.0,"sort":250,"photo":null,"active":true},{"id":"macarona-m","name_ar":"مكرونة بشاميل · وسط","unit_ar":"صينية","note_ar":null,"category":"pans","price":300.0,"sort":260,"photo":null,"active":true},{"id":"macarona-l","name_ar":"مكرونة بشاميل · كبير","unit_ar":"صينية","note_ar":null,"category":"pans","price":450.0,"sort":270,"photo":null,"active":true},{"id":"reqaq-s","name_ar":"رقاق باللحمة · صغير","unit_ar":"صينية","note_ar":null,"category":"pans","price":280.0,"sort":280,"photo":null,"active":true},{"id":"reqaq-m","name_ar":"رقاق باللحمة · وسط","unit_ar":"صينية","note_ar":null,"category":"pans","price":400.0,"sort":290,"photo":null,"active":true},{"id":"reqaq-l","name_ar":"رقاق باللحمة · كبير","unit_ar":"صينية","note_ar":null,"category":"pans","price":550.0,"sort":300,"photo":null,"active":true},{"id":"goulash-s","name_ar":"جلاش باللحمة · صغير","unit_ar":"صينية","note_ar":null,"category":"pans","price":250.0,"sort":310,"photo":null,"active":true},{"id":"goulash-m","name_ar":"جلاش باللحمة · وسط","unit_ar":"صينية","note_ar":null,"category":"pans","price":350.0,"sort":320,"photo":null,"active":true},{"id":"goulash-l","name_ar":"جلاش باللحمة · كبير","unit_ar":"صينية","note_ar":null,"category":"pans","price":500.0,"sort":330,"photo":null,"active":true},{"id":"rice-sha3reya","name_ar":"رز بالشعرية","unit_ar":"الطبق","note_ar":null,"category":"sides","price":90.0,"sort":340,"photo":null,"active":true},{"id":"molokhia","name_ar":"ملوخية","unit_ar":"الطبق","note_ar":null,"category":"sides","price":70.0,"sort":350,"photo":null,"active":true},{"id":"tray-big","name_ar":"صينية العزومة الكبيرة","unit_ar":"صينية","note_ar":"تكفي ٦ لـ٨ أفراد · بطة محشية + ورق عنب + محشي مشكل + ملوخية","category":"trays","price":1300.0,"sort":360,"photo":null,"active":true},{"id":"tray-grill","name_ar":"صينية المشويات","unit_ar":"صينية","note_ar":"تكفي ٦ أفراد · كفتة + حمام كداب + طاووق + رز بسمتي + سمبوسك + سلطات","category":"trays","price":1000.0,"sort":370,"photo":null,"active":true},{"id":"tray-mahshi","name_ar":"صينية المحاشي","unit_ar":"صينية","note_ar":"تكفي ٤ لـ٥ أفراد · فرخة محمرة + محشي مشكل + ممبار","category":"trays","price":700.0,"sort":380,"photo":null,"active":true},{"id":"tray-meat","name_ar":"صينية اللحمة","unit_ar":"صينية","note_ar":"تكفي ٤ لـ٥ أفراد · كباب حلة + رقاق + رز بالشعرية","category":"trays","price":900.0,"sort":390,"photo":null,"active":true}];
-  var PREVIEW_SETTINGS = {"id": 1, "shop_name": "ماما شيف", "latin": "MAMA SHEF", "whatsapp": "201014438505", "phone": "01014438505", "address": "", "city": "", "areas": "", "hours": "", "receipt_note": "إيصال طلب من ماما شيف", "menu_is_demo": false, "show_prices": true};
   var SETTINGS = null;
   function applySettings(s) {
     if (!s) return null;
@@ -254,7 +252,8 @@ body.cartbar-on .wrap{padding-bottom:152px}
     return s;
   }
 
-  /* الإعدادات من قاعدة البيانات. PREVIEW_SETTINGS بتشتغل بس لو الداتابيز وقعت. */
+  /* الإعدادات من قاعدة البيانات. لو الداتابيز وقعت بنستخدم آخر نسخة نجحت
+     (كاش على الجهاز)، ولو مفيش كاش بنشتغل بالإعدادات الافتراضية في الملف. */
   function loadSettings() {
     return fetch(CFG.api + '/rest/v1/hana_settings?select=*&id=eq.1', { headers: { apikey: CFG.anon }, cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
@@ -262,11 +261,14 @@ body.cartbar-on .wrap{padding-bottom:152px}
         var s = rows && rows[0];
         if (!s) throw new Error('no settings');
         SETTINGS_SOURCE = 'db';
+        try { localStorage.setItem(K_SET_CACHE, JSON.stringify(s)); } catch (e) {}
         return applySettings(s);
       })
       .catch(function () {
-        SETTINGS_SOURCE = 'fallback';
-        return applySettings(PREVIEW_SETTINGS);
+        var cached = readJSON(K_SET_CACHE, null);
+        if (cached) { SETTINGS_SOURCE = 'cache'; return applySettings(cached); }
+        SETTINGS_SOURCE = 'offline';
+        return applySettings({});
       });
   }
   var SETTINGS_SOURCE = 'idle';
@@ -296,6 +298,8 @@ body.cartbar-on .wrap{padding-bottom:152px}
   var K_DRAFT = 'mama-shef.v1.draft';
   var K_PENDING = 'mama-shef.v1.pending';
   var K_LAST = 'mama-shef.v1.last';
+  var K_MENU_CACHE = 'mama-shef.v1.menu';
+  var K_SET_CACHE = 'mama-shef.v1.settings';
   (function migrateKeys() {
     var map = { 'hana.v1.cart': K_CART, 'hana.v1.draft': K_DRAFT, 'hana.v1.pending': K_PENDING, 'hana.v1.last': K_LAST, 'hana.v1.receipt': 'mama-shef.v1.receipt' };
     Object.keys(map).forEach(function (old) {
@@ -437,15 +441,17 @@ body.cartbar-on .wrap{padding-bottom:152px}
         if (!rows || !rows.length) throw new Error('empty menu');
         PRODUCTS = rows;
         PRODUCTS_SOURCE = 'db';
+        try { localStorage.setItem(K_MENU_CACHE, JSON.stringify(rows)); } catch (e2) {}
         PRODUCTS_STATE = 'ready';
         PRODUCTS_WAIT = null;
         return PRODUCTS;
       })
       .catch(function (e) {
-        /* الداتابيز وقعت؟ المنيو المحفوظ في الملف بيمنع الموقع إنه يقف */
-        if (PREVIEW_PRODUCTS.length) {
-          PRODUCTS = PREVIEW_PRODUCTS;
-          PRODUCTS_SOURCE = 'fallback';
+        /* الداتابيز وقعت؟ آخر منيو نزل بنجاح على الجهاز ده */
+        var cached = readJSON(K_MENU_CACHE, null);
+        if (cached && cached.length) {
+          PRODUCTS = cached;
+          PRODUCTS_SOURCE = 'cache';
           PRODUCTS_STATE = 'ready';
           PRODUCTS_WAIT = null;
           return PRODUCTS;
@@ -472,11 +478,11 @@ body.cartbar-on .wrap{padding-bottom:152px}
 
   function photoURL(p, size) {
     if (!p) return '';
+    /* صورة اللوحة الأول (هي اللي أحمد بيعدلها)، وبعدين صورة الملف */
+    if (p.photo && /^(data:|https?:|img2\/|img\/|\.?\/)/.test(String(p.photo))) return p.photo;
     if (LOCAL_PHOTO[p.id]) return LOCAL_PHOTO[p.id];
     var g = SIZE_OF[p.id];
     if (g) { var f = SIZES[g.g].items[0][0]; if (LOCAL_PHOTO[f]) return LOCAL_PHOTO[f]; }
-    if (!p.photo) return '';
-    if (/^(data:|https?:)/.test(p.photo)) return p.photo;
     return '';
   }
 
@@ -511,20 +517,7 @@ body.cartbar-on .wrap{padding-bottom:152px}
     }
   }
 
-  var LOGO_IMG = 'data:image/png;base64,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';
   var LOGO_IMG_SM = 'data:image/png;base64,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';
-  var FAVICON = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAABCGlDQ1BJQ0MgUHJvZmlsZQAAeJxjYGA8wQAELAYMDLl5JUVB7k4KEZFRCuwPGBiBEAwSk4sLGHADoKpv1yBqL+viUYcLcKakFicD6Q9ArFIEtBxopAiQLZIOYWuA2EkQtg2IXV5SUAJkB4DYRSFBzkB2CpCtkY7ETkJiJxcUgdT3ANk2uTmlyQh3M/Ck5oUGA2kOIJZhKGYIYnBncAL5H6IkfxEDg8VXBgbmCQixpJkMDNtbGRgkbiHEVBYwMPC3MDBsO48QQ4RJQWJRIliIBYiZ0tIYGD4tZ2DgjWRgEL7AwMAVDQsIHG5TALvNnSEfCNMZchhSgSKeDHkMyQx6QJYRgwGDIYMZAKbWPz9HbOBQAAABIFBMVEXv3tTdzbjv4dX/qqrPz6/k1r/99/MAAADz6+TRxbXm2Mzt5NnMuq3a1Mf//fyYiXn9+PNsWUWvppR4ZVKmmoy8tKbj0ru/v3/Oppr8+fZZRS+JeWbGlIgzFwDUrKLgxbzkzMOqqqq/v7/TzML////++fZjTDi7e26skmy5tpzAiHvNxbT/f3/i2Mzj2Mjw5Nb8+PL//fkgBQA9IwtEKxFTPSd0aDqblHCyaVy4im3KtZjY0Lv/v7/u6Nj47ub//wD//3///6pfPwBSPCZpPillUz9oWlB/fz9/dkd/f3+cW0qGf1GBdGKeiVuWin6dkoOgdD6/f1+hglOgmXK/r3+qo3+xq5WpoJS5o4C3rqDDjIDKspPQv6DKuaDRvqLMzJn871CnAAAAYHRSTlMbxVUDEJH+AP78/f3+/gj+cf79///+/gT/S/7+/v/+//8DBP8ri///S///cwJtzhe2z///////////cfwEbzABAgMQx///TAT2BP9OOTJr//8IMf0Q/i5ZZ1n//3SM1QVGucANAAACX0lEQVR42l1ThXbbUAx97TY96ZEpTuxwIe3KvDKNmRn//y8m2UnbUx1bz9a9FllSupbzFqvw+tvK2x/zgR9nx3at6oNtn083nTceycNmfFfr1ZuEoP/9NmANsCCxsitaX14Tnmk1xVafI5hccJb1N7o1Iczq0oqNDAKkieNH9mXvVwwmzOhXFY6CdHpZg2mmZswIYVV/fY5eQO8w2l7wc5U3/sZ8ZFCFi7C+nz/wYm1kux2LhJKlqL8fLoJq6RU6Xqpw6vV2OEUmYOaqTI90S+lgP0Gayqtd2InAeIJG0k4kE6ANzmGNfLpv69rS3DgL79pJljxJOBe7xoTNLwRUeySPLkXwvd7Lx9uJ+JzSagMsLdU5IsqdI3ayZK8tJjRBlUwYN68WtOKIwDghlCoG9DC8okiHogjYVycScqxiiwaGxpj686LAGhIa61g8SFsPFyuGdVyFQDDWTBgi/yOHgz64Kk1uA4dIKGVCpxGrsi89cM4ZWAY3cMMCGMqjhGkULTxVgRb7g0FxcFB0l7t8LTpwiW1T1MgwSVNu1Jbp/uz2zaBvOJCReJC0o90Msr2o/SgoHU8qLIqrYrHKhmNLq4O81y2wcEuQf9aJHvGAYTUABtHaiu89yvFHz6oQFOAxT6uZI/Iud57cnHdmiBboYTjnEPoMTPOGXzuJ2ZShVLIU02BoDMH12fyuX9RjH7gSGRTPO+EOf4FZ4pG1dDQZe61PdLkFJALN9wSevDc0fb04sjpqxEUQF8rZW2PoXtB3bi3vWbzFUJOF1k/nZZ9uEnSQnZ8v49EoLhnVl2EM/AfZrjzdga3j3QAAAABJRU5ErkJggg==';
-  var LOGO_SVG = '<svg class="brandmark" viewBox="0 0 64 64" aria-hidden="true">' +
-    '<circle cx="32" cy="32" r="30" fill="#faf3e7" stroke="#8d5a4e" stroke-width="1.4"/>' +
-    '<circle cx="32" cy="32" r="26" fill="none" stroke="#b07a6e" stroke-width=".7"/>' +
-    '<path d="M27.5 22c0-2.4 3.4-2.4 3.4-4.8s-3.4-2.4-3.4-4.8" stroke="#b07a6e" stroke-width="1.7" fill="none" stroke-linecap="round"/>' +
-    '<path d="M36.5 22c0-2.4 3.4-2.4 3.4-4.8s-3.4-2.4-3.4-4.8" stroke="#b07a6e" stroke-width="1.7" fill="none" stroke-linecap="round"/>' +
-    '<rect x="16" y="27" width="32" height="4.5" rx="2.2" fill="#8d5a4e"/>' +
-    '<path d="M18.5 31.5h27a13.5 13.5 0 0 1-27 0z" fill="#4a2b1c"/>' +
-    '<path d="M13 50c4.5-6 10.5-7.5 15-5.5" stroke="#6b8f5e" stroke-width="1.5" fill="none" stroke-linecap="round"/>' +
-    '<ellipse cx="17" cy="46.5" rx="2.6" ry="1.5" fill="#6b8f5e" transform="rotate(-30 17 46.5)"/>' +
-    '<ellipse cx="22" cy="43.5" rx="2.6" ry="1.5" fill="#6b8f5e" transform="rotate(-18 22 43.5)"/>' +
-    '</svg>';
 
   var ICONS = {
     home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>',
@@ -895,21 +888,21 @@ body.cartbar-on .wrap{padding-bottom:152px}
         '<div class="mt"><button class="btn btn-dark btn-block" data-action="pdf-share">مشاركة الإيصال عبر واتساب</button></div>'
       : '<div class="hint" style="text-align:center;color:var(--ink-3);font-size:11.5px">الإيصال بيتحفظ على الجهاز اللي اتعمل منه الطلب. لو مش لاقيه هنا، افتح صفحة التتبع برقم الطلب والتليفون وهتلاقي زرار تحميل الإيصال.</div>';
     return '<div class="section center" style="padding-top:26px">' +
-      '<a class="btn btn-gold btn-block" href="' + wa + '" target="_blank" rel="noopener">أكد طلبك مع المحل على واتساب</a>' +
-      '<p style="margin:10px 0 0;font-size:12.5px;line-height:1.8;color:var(--ink-2)">الطلب مش بيوصل للمحل غير لما تبعته من الزرار ده على واتساب.</p>' +
-      '<div class="mt">' + receiptBtns + '</div>' +
-      '<div id="pdf-msg"></div>' +
-      '<div class="okmark" style="margin-top:22px">✓</div>' +
+      '<div class="okmark" style="margin:0 auto 10px">✓</div>' +
+      '<h2 style="margin:0 0 2px;font-size:20px">طلبك اتسجل ووصل للمحل</h2>' +
       '<p style="margin:0;font-size:12.5px;color:var(--ink-3)">رقم الطلب</p>' +
       '<h2 class="bignum">' + esc(number) + '</h2>' +
       '<div class="mt"><span class="pill ' + esc((receiptOrder(number) || {}).status || 'new') + '">' +
         esc(STATUS[(receiptOrder(number) || {}).status] || STATUS.new) + '</span></div>' +
+      '<p style="font-size:13px;line-height:1.9;color:var(--ink-2);margin:14px 0 0">الطلب بقى على شاشة الطلبات عند المحل، ' +
+        'ومش محتاج تعمل أي حاجة تانية.<br>المحل هيتواصل معاك على ' + esc(last.phone || 'رقمك') + ' لتأكيد التفاصيل والسعر النهائي.</p>' +
+      '<div class="mt"><a class="btn btn-gold btn-block" href="#/track?n=' + encodeURIComponent(number) + '">تابع حالة الطلب</a></div>' +
+      '<div class="mt">' + receiptBtns + '</div>' +
+      '<div id="pdf-msg"></div>' +
       '<div class="mt"><button class="btn btn-ghost btn-block" data-action="refresh-order" data-num="' + esc(number) + '">حدّث حالة الطلب</button></div>' +
       '<div id="order-refresh-msg"></div>' +
-      '<p style="font-size:13px;line-height:1.9;color:var(--ink-2);margin-top:14px">تم استلام طلبك بنجاح.<br>المحل هيتواصل معاك على ' +
-        esc(last.phone || 'رقمك') + ' لتأكيد التفاصيل والسعر النهائي.</p>' +
-      '<div class="mt"><a class="btn btn-ghost btn-block" href="#/track?n=' + encodeURIComponent(number) + '">تابع حالة الطلب</a></div>' +
-      '<div class="mt"><a class="btn btn-ghost btn-block" href="' + wa + '" target="_blank" rel="noopener">كلّم المحل على واتساب</a></div>' +
+      '<div class="mt"><a class="btn btn-ghost btn-block" href="' + wa + '" target="_blank" rel="noopener">لو حبيت تأكد الطلب على واتساب</a></div>' +
+      '<p style="margin:8px 0 0;font-size:11.5px;line-height:1.8;color:var(--ink-3)">الواتساب اختياري — الطلب وصل المحل بالفعل.</p>' +
       '<div class="mt"><a class="btn btn-ghost btn-block" href="#/menu">اطلب حاجة تانية</a></div>' +
       '<div class="foot" style="padding-top:20px"><div class="sep"></div>احتفظ برقم الطلب ده، هتحتاجه للمتابعة.</div>' +
       '</div>';
@@ -922,7 +915,7 @@ body.cartbar-on .wrap{padding-bottom:152px}
       '<p style="font-size:12.5px;color:var(--ink-2);line-height:1.9;margin:0 0 16px">اكتب رقم الطلب ورقم التليفون اللي طلبت بيه.</p>' +
       '<form id="tr-form" novalidate>' +
         '<div class="field" data-f="number"><label for="t-number">رقم الطلب</label>' +
-          '<input id="t-number" name="number" dir="ltr" placeholder="HK-1001" value="' + esc(prefill || '') + '">' +
+          '<input id="t-number" name="number" dir="ltr" placeholder="HK-0000" value="' + esc(prefill || '') + '">' +
           '<div class="err" id="tr-err-number">اكتب رقم الطلب.</div></div>' +
         '<div class="field" data-f="phone"><label for="t-phone">رقم التليفون</label>' +
           '<input id="t-phone" name="phone" inputmode="tel" dir="ltr" placeholder="01xxxxxxxxx" value="">' +
@@ -1288,7 +1281,7 @@ body.cartbar-on .wrap{padding-bottom:152px}
       var er = $('#' + (a === 'day' ? 'day-err' : 'slot-err')); if (er) er.style.display = 'none';
     }
     else if (a === 'goto') { nav(t.getAttribute('data-to')); }
-    else if (a === 'back') { if (location.hash && location.hash !== '#/' && history.length > 1) { history.back(); } else { nav('#/'); } }
+    else if (a === 'back') { nav('#/'); }
     else if (a === 'retry-pending') { retryPending(); }
     else if (a === 'drop-pending') { drop(K_PENDING); paint(); }
     else if (a === 'refresh-order') { refreshOrder(t.getAttribute('data-num'), t); }
@@ -1548,7 +1541,7 @@ body.cartbar-on .wrap{padding-bottom:152px}
     return loadFonts().then(function () {
       var cv = drawReceipt(order);
       var blob = pdfFromCanvas(cv);
-      return { blob: blob, name: 'Order-' + String(order.number).replace(/^[A-Z]{2}-/, '') + '.pdf' };
+      return { blob: blob, name: 'MAMA-SHEF-' + String(order.number) + '.pdf' };
     });
   }
 
